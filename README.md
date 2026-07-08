@@ -1,7 +1,21 @@
 # ISCROS-Capstone-Project
 ISCROS is a dual-dataset predictive–prescriptive analytics system that integrates machine learning and optimization to predict delivery delays and enable risk-aware supply chain decision-making using Olist and Brunel datasets.
 
+## Team Project
 
+This repository contains a graduate capstone project completed collaboratively by a team of four as part of the Master's in Data Analytics program.
+
+## My Contributions
+
+My primary contributions to this project included:
+
+- Development and evaluation of machine learning models (Logistic Regression and XGBoost).
+- Model performance evaluation and result interpretation.
+- Support for integrating predictive analytics with the supply chain optimization framework.
+
+> **Note:** This repository is intended to showcase my individual contributions to the overall team project.
+
+## PIPELINE WORKFLOW DOCUMENTATION
 # ============================================================
 # PIPELINE WORKFLOW DOCUMENTATION
 # ============================================================
