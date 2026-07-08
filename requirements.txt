@@ -1,0 +1,14 @@
+pandas
+numpy
+matplotlib
+seaborn
+scikit-learn
+xgboost
+pulp
+jupyter
+notebook
+openpyxl
+joblib
+python-dotenv
+openpyxl 
+shap
